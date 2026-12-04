@@ -55,6 +55,7 @@ A collection of my LeetCode solutions, documenting my problem-solving journey an
 | [1143-longest-common-subsequence](https://github.com/code-with-udit/leetcode-solutions/tree/master/1143-longest-common-subsequence) |
 | [1312-minimum-insertion-steps-to-make-a-string-palindrome](https://github.com/code-with-udit/leetcode-solutions/tree/master/1312-minimum-insertion-steps-to-make-a-string-palindrome) |
 | [2914-minimum-number-of-changes-to-make-binary-string-beautiful](https://github.com/code-with-udit/leetcode-solutions/tree/master/2914-minimum-number-of-changes-to-make-binary-string-beautiful) |
+| [3884-first-matching-character-from-both-ends](https://github.com/code-with-udit/leetcode-solutions/tree/master/3884-first-matching-character-from-both-ends) |
 ## Backtracking
 |  |
 | ------- |
@@ -106,4 +107,8 @@ A collection of my LeetCode solutions, documenting my problem-solving journey an
 |  |
 | ------- |
 | [0036-valid-sudoku](https://github.com/code-with-udit/leetcode-solutions/tree/master/0036-valid-sudoku) |
+## Two Pointers
+|  |
+| ------- |
+| [3884-first-matching-character-from-both-ends](https://github.com/code-with-udit/leetcode-solutions/tree/master/3884-first-matching-character-from-both-ends) |
 <!---LeetCode Topics End-->
