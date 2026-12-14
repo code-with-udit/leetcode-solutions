@@ -24,6 +24,7 @@ A collection of my LeetCode solutions, documenting my problem-solving journey an
 | [0162-find-peak-element](https://github.com/code-with-udit/leetcode-solutions/tree/master/0162-find-peak-element) |
 | [0198-house-robber](https://github.com/code-with-udit/leetcode-solutions/tree/master/0198-house-robber) |
 | [1046-last-stone-weight](https://github.com/code-with-udit/leetcode-solutions/tree/master/1046-last-stone-weight) |
+| [2088-count-fertile-pyramids-in-a-land](https://github.com/code-with-udit/leetcode-solutions/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2256-minimum-average-difference](https://github.com/code-with-udit/leetcode-solutions/tree/master/2256-minimum-average-difference) |
 | [2270-number-of-ways-to-split-array](https://github.com/code-with-udit/leetcode-solutions/tree/master/2270-number-of-ways-to-split-array) |
 | [2295-replace-elements-in-an-array](https://github.com/code-with-udit/leetcode-solutions/tree/master/2295-replace-elements-in-an-array) |
@@ -39,6 +40,7 @@ A collection of my LeetCode solutions, documenting my problem-solving journey an
 | [0516-longest-palindromic-subsequence](https://github.com/code-with-udit/leetcode-solutions/tree/master/0516-longest-palindromic-subsequence) |
 | [1143-longest-common-subsequence](https://github.com/code-with-udit/leetcode-solutions/tree/master/1143-longest-common-subsequence) |
 | [1312-minimum-insertion-steps-to-make-a-string-palindrome](https://github.com/code-with-udit/leetcode-solutions/tree/master/1312-minimum-insertion-steps-to-make-a-string-palindrome) |
+| [2088-count-fertile-pyramids-in-a-land](https://github.com/code-with-udit/leetcode-solutions/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [3693-climbing-stairs-ii](https://github.com/code-with-udit/leetcode-solutions/tree/master/3693-climbing-stairs-ii) |
 ## Heap (Priority Queue)
 |  |
@@ -122,6 +124,7 @@ A collection of my LeetCode solutions, documenting my problem-solving journey an
 |  |
 | ------- |
 | [0036-valid-sudoku](https://github.com/code-with-udit/leetcode-solutions/tree/master/0036-valid-sudoku) |
+| [2088-count-fertile-pyramids-in-a-land](https://github.com/code-with-udit/leetcode-solutions/tree/master/2088-count-fertile-pyramids-in-a-land) |
 ## Two Pointers
 |  |
 | ------- |
