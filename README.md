@@ -90,6 +90,7 @@ A collection of my LeetCode solutions, documenting my problem-solving journey an
 ## Math
 |  |
 | ------- |
+| [0009-palindrome-number](https://github.com/code-with-udit/leetcode-solutions/tree/master/0009-palindrome-number) |
 | [3360-stone-removal-game](https://github.com/code-with-udit/leetcode-solutions/tree/master/3360-stone-removal-game) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/code-with-udit/leetcode-solutions/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Simulation
