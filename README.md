@@ -6,6 +6,7 @@ A collection of my LeetCode solutions, documenting my problem-solving journey an
 ## Tree
 |  |
 | ------- |
+| [0098-validate-binary-search-tree](https://github.com/code-with-udit/leetcode-solutions/tree/master/0098-validate-binary-search-tree) |
 | [0107-binary-tree-level-order-traversal-ii](https://github.com/code-with-udit/leetcode-solutions/tree/master/0107-binary-tree-level-order-traversal-ii) |
 ## Breadth-First Search
 |  |
@@ -15,6 +16,7 @@ A collection of my LeetCode solutions, documenting my problem-solving journey an
 ## Binary Tree
 |  |
 | ------- |
+| [0098-validate-binary-search-tree](https://github.com/code-with-udit/leetcode-solutions/tree/master/0098-validate-binary-search-tree) |
 | [0107-binary-tree-level-order-traversal-ii](https://github.com/code-with-udit/leetcode-solutions/tree/master/0107-binary-tree-level-order-traversal-ii) |
 ## Array
 |  |
@@ -101,6 +103,7 @@ A collection of my LeetCode solutions, documenting my problem-solving journey an
 ## Depth-First Search
 |  |
 | ------- |
+| [0098-validate-binary-search-tree](https://github.com/code-with-udit/leetcode-solutions/tree/master/0098-validate-binary-search-tree) |
 | [0547-number-of-provinces](https://github.com/code-with-udit/leetcode-solutions/tree/master/0547-number-of-provinces) |
 ## Union-Find
 |  |
@@ -138,4 +141,8 @@ A collection of my LeetCode solutions, documenting my problem-solving journey an
 |  |
 | ------- |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/code-with-udit/leetcode-solutions/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
+## Binary Search Tree
+|  |
+| ------- |
+| [0098-validate-binary-search-tree](https://github.com/code-with-udit/leetcode-solutions/tree/master/0098-validate-binary-search-tree) |
 <!---LeetCode Topics End-->
