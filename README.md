@@ -25,6 +25,7 @@ A collection of my LeetCode solutions, documenting my problem-solving journey an
 | [0051-n-queens](https://github.com/code-with-udit/leetcode-solutions/tree/master/0051-n-queens) |
 | [0162-find-peak-element](https://github.com/code-with-udit/leetcode-solutions/tree/master/0162-find-peak-element) |
 | [0198-house-robber](https://github.com/code-with-udit/leetcode-solutions/tree/master/0198-house-robber) |
+| [0704-binary-search](https://github.com/code-with-udit/leetcode-solutions/tree/master/0704-binary-search) |
 | [1046-last-stone-weight](https://github.com/code-with-udit/leetcode-solutions/tree/master/1046-last-stone-weight) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/code-with-udit/leetcode-solutions/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2256-minimum-average-difference](https://github.com/code-with-udit/leetcode-solutions/tree/master/2256-minimum-average-difference) |
@@ -85,6 +86,7 @@ A collection of my LeetCode solutions, documenting my problem-solving journey an
 |  |
 | ------- |
 | [0162-find-peak-element](https://github.com/code-with-udit/leetcode-solutions/tree/master/0162-find-peak-element) |
+| [0704-binary-search](https://github.com/code-with-udit/leetcode-solutions/tree/master/0704-binary-search) |
 ## Longest Common Subsequence
 |  |
 | ------- |
