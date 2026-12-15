@@ -23,6 +23,7 @@ A collection of my LeetCode solutions, documenting my problem-solving journey an
 ## Array
 |  |
 | ------- |
+| [0035-search-insert-position](https://github.com/code-with-udit/leetcode-solutions/tree/master/0035-search-insert-position) |
 | [0036-valid-sudoku](https://github.com/code-with-udit/leetcode-solutions/tree/master/0036-valid-sudoku) |
 | [0051-n-queens](https://github.com/code-with-udit/leetcode-solutions/tree/master/0051-n-queens) |
 | [0162-find-peak-element](https://github.com/code-with-udit/leetcode-solutions/tree/master/0162-find-peak-element) |
@@ -87,6 +88,7 @@ A collection of my LeetCode solutions, documenting my problem-solving journey an
 ## Binary Search
 |  |
 | ------- |
+| [0035-search-insert-position](https://github.com/code-with-udit/leetcode-solutions/tree/master/0035-search-insert-position) |
 | [0162-find-peak-element](https://github.com/code-with-udit/leetcode-solutions/tree/master/0162-find-peak-element) |
 | [0704-binary-search](https://github.com/code-with-udit/leetcode-solutions/tree/master/0704-binary-search) |
 ## Longest Common Subsequence
