@@ -41,6 +41,7 @@ A collection of my LeetCode solutions, documenting my problem-solving journey an
 ## Dynamic Programming
 |  |
 | ------- |
+| [0070-climbing-stairs](https://github.com/code-with-udit/leetcode-solutions/tree/master/0070-climbing-stairs) |
 | [0072-edit-distance](https://github.com/code-with-udit/leetcode-solutions/tree/master/0072-edit-distance) |
 | [0198-house-robber](https://github.com/code-with-udit/leetcode-solutions/tree/master/0198-house-robber) |
 | [0516-longest-palindromic-subsequence](https://github.com/code-with-udit/leetcode-solutions/tree/master/0516-longest-palindromic-subsequence) |
@@ -99,6 +100,7 @@ A collection of my LeetCode solutions, documenting my problem-solving journey an
 |  |
 | ------- |
 | [0009-palindrome-number](https://github.com/code-with-udit/leetcode-solutions/tree/master/0009-palindrome-number) |
+| [0070-climbing-stairs](https://github.com/code-with-udit/leetcode-solutions/tree/master/0070-climbing-stairs) |
 | [3360-stone-removal-game](https://github.com/code-with-udit/leetcode-solutions/tree/master/3360-stone-removal-game) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/code-with-udit/leetcode-solutions/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Simulation
@@ -160,4 +162,8 @@ A collection of my LeetCode solutions, documenting my problem-solving journey an
 |  |
 | ------- |
 | [0109-convert-sorted-list-to-binary-search-tree](https://github.com/code-with-udit/leetcode-solutions/tree/master/0109-convert-sorted-list-to-binary-search-tree) |
+## Memoization
+|  |
+| ------- |
+| [0070-climbing-stairs](https://github.com/code-with-udit/leetcode-solutions/tree/master/0070-climbing-stairs) |
 <!---LeetCode Topics End-->
