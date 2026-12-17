@@ -71,6 +71,7 @@ A collection of my LeetCode solutions, documenting my problem-solving journey an
 | [0072-edit-distance](https://github.com/code-with-udit/leetcode-solutions/tree/master/0072-edit-distance) |
 | [0299-bulls-and-cows](https://github.com/code-with-udit/leetcode-solutions/tree/master/0299-bulls-and-cows) |
 | [0516-longest-palindromic-subsequence](https://github.com/code-with-udit/leetcode-solutions/tree/master/0516-longest-palindromic-subsequence) |
+| [1047-remove-all-adjacent-duplicates-in-string](https://github.com/code-with-udit/leetcode-solutions/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 | [1143-longest-common-subsequence](https://github.com/code-with-udit/leetcode-solutions/tree/master/1143-longest-common-subsequence) |
 | [1312-minimum-insertion-steps-to-make-a-string-palindrome](https://github.com/code-with-udit/leetcode-solutions/tree/master/1312-minimum-insertion-steps-to-make-a-string-palindrome) |
 | [1844-replace-all-digits-with-characters](https://github.com/code-with-udit/leetcode-solutions/tree/master/1844-replace-all-digits-with-characters) |
@@ -166,4 +167,8 @@ A collection of my LeetCode solutions, documenting my problem-solving journey an
 |  |
 | ------- |
 | [0070-climbing-stairs](https://github.com/code-with-udit/leetcode-solutions/tree/master/0070-climbing-stairs) |
+## Stack
+|  |
+| ------- |
+| [1047-remove-all-adjacent-duplicates-in-string](https://github.com/code-with-udit/leetcode-solutions/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 <!---LeetCode Topics End-->
