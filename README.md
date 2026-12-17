@@ -159,6 +159,7 @@ A collection of my LeetCode solutions, documenting my problem-solving journey an
 |  |
 | ------- |
 | [0109-convert-sorted-list-to-binary-search-tree](https://github.com/code-with-udit/leetcode-solutions/tree/master/0109-convert-sorted-list-to-binary-search-tree) |
+| [2487-remove-nodes-from-linked-list](https://github.com/code-with-udit/leetcode-solutions/tree/master/2487-remove-nodes-from-linked-list) |
 ## Divide and Conquer
 |  |
 | ------- |
@@ -171,4 +172,13 @@ A collection of my LeetCode solutions, documenting my problem-solving journey an
 |  |
 | ------- |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/code-with-udit/leetcode-solutions/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
+| [2487-remove-nodes-from-linked-list](https://github.com/code-with-udit/leetcode-solutions/tree/master/2487-remove-nodes-from-linked-list) |
+## Recursion
+|  |
+| ------- |
+| [2487-remove-nodes-from-linked-list](https://github.com/code-with-udit/leetcode-solutions/tree/master/2487-remove-nodes-from-linked-list) |
+## Monotonic Stack
+|  |
+| ------- |
+| [2487-remove-nodes-from-linked-list](https://github.com/code-with-udit/leetcode-solutions/tree/master/2487-remove-nodes-from-linked-list) |
 <!---LeetCode Topics End-->
