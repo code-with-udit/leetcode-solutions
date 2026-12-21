@@ -8,7 +8,7 @@ public:
             for(int j = 1; j < col - 1; j++){
                 if(grid[i][j] && grid[i - 1][j]){
                     grid[i][j] = min(grid[i - 1][j - 1], 
-                                        grid[i - 1][j + 1]) + 1;
+                                    grid[i - 1][j + 1]) + 1;
                     result += grid[i][j] - 1;
                 }
             }
