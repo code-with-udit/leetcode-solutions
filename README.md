@@ -78,6 +78,7 @@ A collection of my LeetCode solutions, documenting my problem-solving journey an
 | [1312-minimum-insertion-steps-to-make-a-string-palindrome](https://github.com/code-with-udit/leetcode-solutions/tree/master/1312-minimum-insertion-steps-to-make-a-string-palindrome) |
 | [1844-replace-all-digits-with-characters](https://github.com/code-with-udit/leetcode-solutions/tree/master/1844-replace-all-digits-with-characters) |
 | [2914-minimum-number-of-changes-to-make-binary-string-beautiful](https://github.com/code-with-udit/leetcode-solutions/tree/master/2914-minimum-number-of-changes-to-make-binary-string-beautiful) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/code-with-udit/leetcode-solutions/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3884-first-matching-character-from-both-ends](https://github.com/code-with-udit/leetcode-solutions/tree/master/3884-first-matching-character-from-both-ends) |
 ## Backtracking
 |  |
@@ -132,10 +133,12 @@ A collection of my LeetCode solutions, documenting my problem-solving journey an
 | [0299-bulls-and-cows](https://github.com/code-with-udit/leetcode-solutions/tree/master/0299-bulls-and-cows) |
 | [2295-replace-elements-in-an-array](https://github.com/code-with-udit/leetcode-solutions/tree/master/2295-replace-elements-in-an-array) |
 | [3217-delete-nodes-from-linked-list-present-in-array](https://github.com/code-with-udit/leetcode-solutions/tree/master/3217-delete-nodes-from-linked-list-present-in-array) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/code-with-udit/leetcode-solutions/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Counting
 |  |
 | ------- |
 | [0299-bulls-and-cows](https://github.com/code-with-udit/leetcode-solutions/tree/master/0299-bulls-and-cows) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/code-with-udit/leetcode-solutions/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Matrix
 |  |
 | ------- |
@@ -148,10 +151,12 @@ A collection of my LeetCode solutions, documenting my problem-solving journey an
 ## Greedy
 |  |
 | ------- |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/code-with-udit/leetcode-solutions/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/code-with-udit/leetcode-solutions/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Sorting
 |  |
 | ------- |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/code-with-udit/leetcode-solutions/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/code-with-udit/leetcode-solutions/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Binary Search Tree
 |  |
