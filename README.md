@@ -40,6 +40,7 @@ A collection of my LeetCode solutions, documenting my problem-solving journey an
 | [3364-minimum-positive-sum-subarray](https://github.com/code-with-udit/leetcode-solutions/tree/master/3364-minimum-positive-sum-subarray) |
 | [3693-climbing-stairs-ii](https://github.com/code-with-udit/leetcode-solutions/tree/master/3693-climbing-stairs-ii) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/code-with-udit/leetcode-solutions/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
+| [3978-unique-middle-element](https://github.com/code-with-udit/leetcode-solutions/tree/master/3978-unique-middle-element) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -141,6 +142,7 @@ A collection of my LeetCode solutions, documenting my problem-solving journey an
 | ------- |
 | [0299-bulls-and-cows](https://github.com/code-with-udit/leetcode-solutions/tree/master/0299-bulls-and-cows) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/code-with-udit/leetcode-solutions/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
+| [3978-unique-middle-element](https://github.com/code-with-udit/leetcode-solutions/tree/master/3978-unique-middle-element) |
 ## Matrix
 |  |
 | ------- |
