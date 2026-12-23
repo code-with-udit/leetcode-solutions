@@ -27,6 +27,7 @@ A collection of my LeetCode solutions, documenting my problem-solving journey an
 | [0036-valid-sudoku](https://github.com/code-with-udit/leetcode-solutions/tree/master/0036-valid-sudoku) |
 | [0051-n-queens](https://github.com/code-with-udit/leetcode-solutions/tree/master/0051-n-queens) |
 | [0063-unique-paths-ii](https://github.com/code-with-udit/leetcode-solutions/tree/master/0063-unique-paths-ii) |
+| [0078-subsets](https://github.com/code-with-udit/leetcode-solutions/tree/master/0078-subsets) |
 | [0162-find-peak-element](https://github.com/code-with-udit/leetcode-solutions/tree/master/0162-find-peak-element) |
 | [0198-house-robber](https://github.com/code-with-udit/leetcode-solutions/tree/master/0198-house-robber) |
 | [0704-binary-search](https://github.com/code-with-udit/leetcode-solutions/tree/master/0704-binary-search) |
@@ -89,6 +90,7 @@ A collection of my LeetCode solutions, documenting my problem-solving journey an
 | ------- |
 | [0051-n-queens](https://github.com/code-with-udit/leetcode-solutions/tree/master/0051-n-queens) |
 | [0052-n-queens-ii](https://github.com/code-with-udit/leetcode-solutions/tree/master/0052-n-queens-ii) |
+| [0078-subsets](https://github.com/code-with-udit/leetcode-solutions/tree/master/0078-subsets) |
 ## Algorithm X
 |  |
 | ------- |
@@ -198,4 +200,8 @@ A collection of my LeetCode solutions, documenting my problem-solving journey an
 |  |
 | ------- |
 | [2487-remove-nodes-from-linked-list](https://github.com/code-with-udit/leetcode-solutions/tree/master/2487-remove-nodes-from-linked-list) |
+## Bit Manipulation
+|  |
+| ------- |
+| [0078-subsets](https://github.com/code-with-udit/leetcode-solutions/tree/master/0078-subsets) |
 <!---LeetCode Topics End-->
