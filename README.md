@@ -74,6 +74,7 @@ A collection of my LeetCode solutions, documenting my problem-solving journey an
 | [0003-longest-substring-without-repeating-characters](https://github.com/code-with-udit/leetcode-solutions/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0072-edit-distance](https://github.com/code-with-udit/leetcode-solutions/tree/master/0072-edit-distance) |
 | [0299-bulls-and-cows](https://github.com/code-with-udit/leetcode-solutions/tree/master/0299-bulls-and-cows) |
+| [0383-ransom-note](https://github.com/code-with-udit/leetcode-solutions/tree/master/0383-ransom-note) |
 | [0516-longest-palindromic-subsequence](https://github.com/code-with-udit/leetcode-solutions/tree/master/0516-longest-palindromic-subsequence) |
 | [0521-longest-uncommon-subsequence-i](https://github.com/code-with-udit/leetcode-solutions/tree/master/0521-longest-uncommon-subsequence-i) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/code-with-udit/leetcode-solutions/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
@@ -134,6 +135,7 @@ A collection of my LeetCode solutions, documenting my problem-solving journey an
 | [0003-longest-substring-without-repeating-characters](https://github.com/code-with-udit/leetcode-solutions/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0036-valid-sudoku](https://github.com/code-with-udit/leetcode-solutions/tree/master/0036-valid-sudoku) |
 | [0299-bulls-and-cows](https://github.com/code-with-udit/leetcode-solutions/tree/master/0299-bulls-and-cows) |
+| [0383-ransom-note](https://github.com/code-with-udit/leetcode-solutions/tree/master/0383-ransom-note) |
 | [2295-replace-elements-in-an-array](https://github.com/code-with-udit/leetcode-solutions/tree/master/2295-replace-elements-in-an-array) |
 | [3217-delete-nodes-from-linked-list-present-in-array](https://github.com/code-with-udit/leetcode-solutions/tree/master/3217-delete-nodes-from-linked-list-present-in-array) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/code-with-udit/leetcode-solutions/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
@@ -141,6 +143,7 @@ A collection of my LeetCode solutions, documenting my problem-solving journey an
 |  |
 | ------- |
 | [0299-bulls-and-cows](https://github.com/code-with-udit/leetcode-solutions/tree/master/0299-bulls-and-cows) |
+| [0383-ransom-note](https://github.com/code-with-udit/leetcode-solutions/tree/master/0383-ransom-note) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/code-with-udit/leetcode-solutions/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3978-unique-middle-element](https://github.com/code-with-udit/leetcode-solutions/tree/master/3978-unique-middle-element) |
 ## Matrix
