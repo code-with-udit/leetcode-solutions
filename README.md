@@ -36,6 +36,7 @@ A collection of my LeetCode solutions, documenting my problem-solving journey an
 | [2256-minimum-average-difference](https://github.com/code-with-udit/leetcode-solutions/tree/master/2256-minimum-average-difference) |
 | [2270-number-of-ways-to-split-array](https://github.com/code-with-udit/leetcode-solutions/tree/master/2270-number-of-ways-to-split-array) |
 | [2295-replace-elements-in-an-array](https://github.com/code-with-udit/leetcode-solutions/tree/master/2295-replace-elements-in-an-array) |
+| [2570-merge-two-2d-arrays-by-summing-values](https://github.com/code-with-udit/leetcode-solutions/tree/master/2570-merge-two-2d-arrays-by-summing-values) |
 | [3105-longest-strictly-increasing-or-strictly-decreasing-subarray](https://github.com/code-with-udit/leetcode-solutions/tree/master/3105-longest-strictly-increasing-or-strictly-decreasing-subarray) |
 | [3217-delete-nodes-from-linked-list-present-in-array](https://github.com/code-with-udit/leetcode-solutions/tree/master/3217-delete-nodes-from-linked-list-present-in-array) |
 | [3364-minimum-positive-sum-subarray](https://github.com/code-with-udit/leetcode-solutions/tree/master/3364-minimum-positive-sum-subarray) |
@@ -141,6 +142,7 @@ A collection of my LeetCode solutions, documenting my problem-solving journey an
 | [0299-bulls-and-cows](https://github.com/code-with-udit/leetcode-solutions/tree/master/0299-bulls-and-cows) |
 | [0383-ransom-note](https://github.com/code-with-udit/leetcode-solutions/tree/master/0383-ransom-note) |
 | [2295-replace-elements-in-an-array](https://github.com/code-with-udit/leetcode-solutions/tree/master/2295-replace-elements-in-an-array) |
+| [2570-merge-two-2d-arrays-by-summing-values](https://github.com/code-with-udit/leetcode-solutions/tree/master/2570-merge-two-2d-arrays-by-summing-values) |
 | [3217-delete-nodes-from-linked-list-present-in-array](https://github.com/code-with-udit/leetcode-solutions/tree/master/3217-delete-nodes-from-linked-list-present-in-array) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/code-with-udit/leetcode-solutions/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3842-toggle-light-bulbs](https://github.com/code-with-udit/leetcode-solutions/tree/master/3842-toggle-light-bulbs) |
@@ -160,6 +162,7 @@ A collection of my LeetCode solutions, documenting my problem-solving journey an
 ## Two Pointers
 |  |
 | ------- |
+| [2570-merge-two-2d-arrays-by-summing-values](https://github.com/code-with-udit/leetcode-solutions/tree/master/2570-merge-two-2d-arrays-by-summing-values) |
 | [3884-first-matching-character-from-both-ends](https://github.com/code-with-udit/leetcode-solutions/tree/master/3884-first-matching-character-from-both-ends) |
 ## Greedy
 |  |
