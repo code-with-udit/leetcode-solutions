@@ -23,6 +23,7 @@ A collection of my LeetCode solutions, documenting my problem-solving journey an
 ## Array
 |  |
 | ------- |
+| [0015-3sum](https://github.com/code-with-udit/leetcode-solutions/tree/master/0015-3sum) |
 | [0035-search-insert-position](https://github.com/code-with-udit/leetcode-solutions/tree/master/0035-search-insert-position) |
 | [0036-valid-sudoku](https://github.com/code-with-udit/leetcode-solutions/tree/master/0036-valid-sudoku) |
 | [0051-n-queens](https://github.com/code-with-udit/leetcode-solutions/tree/master/0051-n-queens) |
@@ -169,6 +170,7 @@ A collection of my LeetCode solutions, documenting my problem-solving journey an
 ## Two Pointers
 |  |
 | ------- |
+| [0015-3sum](https://github.com/code-with-udit/leetcode-solutions/tree/master/0015-3sum) |
 | [0088-merge-sorted-array](https://github.com/code-with-udit/leetcode-solutions/tree/master/0088-merge-sorted-array) |
 | [0189-rotate-array](https://github.com/code-with-udit/leetcode-solutions/tree/master/0189-rotate-array) |
 | [2161-partition-array-according-to-given-pivot](https://github.com/code-with-udit/leetcode-solutions/tree/master/2161-partition-array-according-to-given-pivot) |
@@ -183,6 +185,7 @@ A collection of my LeetCode solutions, documenting my problem-solving journey an
 ## Sorting
 |  |
 | ------- |
+| [0015-3sum](https://github.com/code-with-udit/leetcode-solutions/tree/master/0015-3sum) |
 | [0088-merge-sorted-array](https://github.com/code-with-udit/leetcode-solutions/tree/master/0088-merge-sorted-array) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/code-with-udit/leetcode-solutions/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/code-with-udit/leetcode-solutions/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
