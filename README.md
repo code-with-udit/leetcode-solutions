@@ -39,6 +39,7 @@ A collection of my LeetCode solutions, documenting my problem-solving journey an
 | [2256-minimum-average-difference](https://github.com/code-with-udit/leetcode-solutions/tree/master/2256-minimum-average-difference) |
 | [2270-number-of-ways-to-split-array](https://github.com/code-with-udit/leetcode-solutions/tree/master/2270-number-of-ways-to-split-array) |
 | [2295-replace-elements-in-an-array](https://github.com/code-with-udit/leetcode-solutions/tree/master/2295-replace-elements-in-an-array) |
+| [2460-apply-operations-to-an-array](https://github.com/code-with-udit/leetcode-solutions/tree/master/2460-apply-operations-to-an-array) |
 | [2570-merge-two-2d-arrays-by-summing-values](https://github.com/code-with-udit/leetcode-solutions/tree/master/2570-merge-two-2d-arrays-by-summing-values) |
 | [3105-longest-strictly-increasing-or-strictly-decreasing-subarray](https://github.com/code-with-udit/leetcode-solutions/tree/master/3105-longest-strictly-increasing-or-strictly-decreasing-subarray) |
 | [3217-delete-nodes-from-linked-list-present-in-array](https://github.com/code-with-udit/leetcode-solutions/tree/master/3217-delete-nodes-from-linked-list-present-in-array) |
@@ -124,6 +125,7 @@ A collection of my LeetCode solutions, documenting my problem-solving journey an
 | ------- |
 | [2161-partition-array-according-to-given-pivot](https://github.com/code-with-udit/leetcode-solutions/tree/master/2161-partition-array-according-to-given-pivot) |
 | [2295-replace-elements-in-an-array](https://github.com/code-with-udit/leetcode-solutions/tree/master/2295-replace-elements-in-an-array) |
+| [2460-apply-operations-to-an-array](https://github.com/code-with-udit/leetcode-solutions/tree/master/2460-apply-operations-to-an-array) |
 | [3360-stone-removal-game](https://github.com/code-with-udit/leetcode-solutions/tree/master/3360-stone-removal-game) |
 | [3842-toggle-light-bulbs](https://github.com/code-with-udit/leetcode-solutions/tree/master/3842-toggle-light-bulbs) |
 ## Depth-First Search
@@ -170,6 +172,7 @@ A collection of my LeetCode solutions, documenting my problem-solving journey an
 | [0088-merge-sorted-array](https://github.com/code-with-udit/leetcode-solutions/tree/master/0088-merge-sorted-array) |
 | [0189-rotate-array](https://github.com/code-with-udit/leetcode-solutions/tree/master/0189-rotate-array) |
 | [2161-partition-array-according-to-given-pivot](https://github.com/code-with-udit/leetcode-solutions/tree/master/2161-partition-array-according-to-given-pivot) |
+| [2460-apply-operations-to-an-array](https://github.com/code-with-udit/leetcode-solutions/tree/master/2460-apply-operations-to-an-array) |
 | [2570-merge-two-2d-arrays-by-summing-values](https://github.com/code-with-udit/leetcode-solutions/tree/master/2570-merge-two-2d-arrays-by-summing-values) |
 | [3884-first-matching-character-from-both-ends](https://github.com/code-with-udit/leetcode-solutions/tree/master/3884-first-matching-character-from-both-ends) |
 ## Greedy
