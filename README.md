@@ -30,6 +30,7 @@ A collection of my LeetCode solutions, documenting my problem-solving journey an
 | [0078-subsets](https://github.com/code-with-udit/leetcode-solutions/tree/master/0078-subsets) |
 | [0088-merge-sorted-array](https://github.com/code-with-udit/leetcode-solutions/tree/master/0088-merge-sorted-array) |
 | [0162-find-peak-element](https://github.com/code-with-udit/leetcode-solutions/tree/master/0162-find-peak-element) |
+| [0189-rotate-array](https://github.com/code-with-udit/leetcode-solutions/tree/master/0189-rotate-array) |
 | [0198-house-robber](https://github.com/code-with-udit/leetcode-solutions/tree/master/0198-house-robber) |
 | [0704-binary-search](https://github.com/code-with-udit/leetcode-solutions/tree/master/0704-binary-search) |
 | [1046-last-stone-weight](https://github.com/code-with-udit/leetcode-solutions/tree/master/1046-last-stone-weight) |
@@ -114,6 +115,7 @@ A collection of my LeetCode solutions, documenting my problem-solving journey an
 | ------- |
 | [0009-palindrome-number](https://github.com/code-with-udit/leetcode-solutions/tree/master/0009-palindrome-number) |
 | [0070-climbing-stairs](https://github.com/code-with-udit/leetcode-solutions/tree/master/0070-climbing-stairs) |
+| [0189-rotate-array](https://github.com/code-with-udit/leetcode-solutions/tree/master/0189-rotate-array) |
 | [3360-stone-removal-game](https://github.com/code-with-udit/leetcode-solutions/tree/master/3360-stone-removal-game) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/code-with-udit/leetcode-solutions/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Simulation
@@ -164,6 +166,7 @@ A collection of my LeetCode solutions, documenting my problem-solving journey an
 |  |
 | ------- |
 | [0088-merge-sorted-array](https://github.com/code-with-udit/leetcode-solutions/tree/master/0088-merge-sorted-array) |
+| [0189-rotate-array](https://github.com/code-with-udit/leetcode-solutions/tree/master/0189-rotate-array) |
 | [2570-merge-two-2d-arrays-by-summing-values](https://github.com/code-with-udit/leetcode-solutions/tree/master/2570-merge-two-2d-arrays-by-summing-values) |
 | [3884-first-matching-character-from-both-ends](https://github.com/code-with-udit/leetcode-solutions/tree/master/3884-first-matching-character-from-both-ends) |
 ## Greedy
