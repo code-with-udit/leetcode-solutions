@@ -35,6 +35,7 @@ A collection of my LeetCode solutions, documenting my problem-solving journey an
 | [0189-rotate-array](https://github.com/code-with-udit/leetcode-solutions/tree/master/0189-rotate-array) |
 | [0198-house-robber](https://github.com/code-with-udit/leetcode-solutions/tree/master/0198-house-robber) |
 | [0704-binary-search](https://github.com/code-with-udit/leetcode-solutions/tree/master/0704-binary-search) |
+| [0983-minimum-cost-for-tickets](https://github.com/code-with-udit/leetcode-solutions/tree/master/0983-minimum-cost-for-tickets) |
 | [1046-last-stone-weight](https://github.com/code-with-udit/leetcode-solutions/tree/master/1046-last-stone-weight) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/code-with-udit/leetcode-solutions/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2161-partition-array-according-to-given-pivot](https://github.com/code-with-udit/leetcode-solutions/tree/master/2161-partition-array-according-to-given-pivot) |
@@ -58,6 +59,7 @@ A collection of my LeetCode solutions, documenting my problem-solving journey an
 | [0072-edit-distance](https://github.com/code-with-udit/leetcode-solutions/tree/master/0072-edit-distance) |
 | [0198-house-robber](https://github.com/code-with-udit/leetcode-solutions/tree/master/0198-house-robber) |
 | [0516-longest-palindromic-subsequence](https://github.com/code-with-udit/leetcode-solutions/tree/master/0516-longest-palindromic-subsequence) |
+| [0983-minimum-cost-for-tickets](https://github.com/code-with-udit/leetcode-solutions/tree/master/0983-minimum-cost-for-tickets) |
 | [1143-longest-common-subsequence](https://github.com/code-with-udit/leetcode-solutions/tree/master/1143-longest-common-subsequence) |
 | [1312-minimum-insertion-steps-to-make-a-string-palindrome](https://github.com/code-with-udit/leetcode-solutions/tree/master/1312-minimum-insertion-steps-to-make-a-string-palindrome) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/code-with-udit/leetcode-solutions/tree/master/2088-count-fertile-pyramids-in-a-land) |
