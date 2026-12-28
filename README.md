@@ -59,6 +59,7 @@ A collection of my LeetCode solutions, documenting my problem-solving journey an
 | [0070-climbing-stairs](https://github.com/code-with-udit/leetcode-solutions/tree/master/0070-climbing-stairs) |
 | [0072-edit-distance](https://github.com/code-with-udit/leetcode-solutions/tree/master/0072-edit-distance) |
 | [0198-house-robber](https://github.com/code-with-udit/leetcode-solutions/tree/master/0198-house-robber) |
+| [0392-is-subsequence](https://github.com/code-with-udit/leetcode-solutions/tree/master/0392-is-subsequence) |
 | [0516-longest-palindromic-subsequence](https://github.com/code-with-udit/leetcode-solutions/tree/master/0516-longest-palindromic-subsequence) |
 | [0983-minimum-cost-for-tickets](https://github.com/code-with-udit/leetcode-solutions/tree/master/0983-minimum-cost-for-tickets) |
 | [1143-longest-common-subsequence](https://github.com/code-with-udit/leetcode-solutions/tree/master/1143-longest-common-subsequence) |
@@ -87,6 +88,7 @@ A collection of my LeetCode solutions, documenting my problem-solving journey an
 | [0072-edit-distance](https://github.com/code-with-udit/leetcode-solutions/tree/master/0072-edit-distance) |
 | [0299-bulls-and-cows](https://github.com/code-with-udit/leetcode-solutions/tree/master/0299-bulls-and-cows) |
 | [0383-ransom-note](https://github.com/code-with-udit/leetcode-solutions/tree/master/0383-ransom-note) |
+| [0392-is-subsequence](https://github.com/code-with-udit/leetcode-solutions/tree/master/0392-is-subsequence) |
 | [0516-longest-palindromic-subsequence](https://github.com/code-with-udit/leetcode-solutions/tree/master/0516-longest-palindromic-subsequence) |
 | [0521-longest-uncommon-subsequence-i](https://github.com/code-with-udit/leetcode-solutions/tree/master/0521-longest-uncommon-subsequence-i) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/code-with-udit/leetcode-solutions/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
@@ -181,6 +183,7 @@ A collection of my LeetCode solutions, documenting my problem-solving journey an
 | [0015-3sum](https://github.com/code-with-udit/leetcode-solutions/tree/master/0015-3sum) |
 | [0088-merge-sorted-array](https://github.com/code-with-udit/leetcode-solutions/tree/master/0088-merge-sorted-array) |
 | [0189-rotate-array](https://github.com/code-with-udit/leetcode-solutions/tree/master/0189-rotate-array) |
+| [0392-is-subsequence](https://github.com/code-with-udit/leetcode-solutions/tree/master/0392-is-subsequence) |
 | [2161-partition-array-according-to-given-pivot](https://github.com/code-with-udit/leetcode-solutions/tree/master/2161-partition-array-according-to-given-pivot) |
 | [2460-apply-operations-to-an-array](https://github.com/code-with-udit/leetcode-solutions/tree/master/2460-apply-operations-to-an-array) |
 | [2570-merge-two-2d-arrays-by-summing-values](https://github.com/code-with-udit/leetcode-solutions/tree/master/2570-merge-two-2d-arrays-by-summing-values) |
