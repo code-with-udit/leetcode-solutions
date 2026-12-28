@@ -55,6 +55,7 @@ A collection of my LeetCode solutions, documenting my problem-solving journey an
 ## Dynamic Programming
 |  |
 | ------- |
+| [0022-generate-parentheses](https://github.com/code-with-udit/leetcode-solutions/tree/master/0022-generate-parentheses) |
 | [0063-unique-paths-ii](https://github.com/code-with-udit/leetcode-solutions/tree/master/0063-unique-paths-ii) |
 | [0070-climbing-stairs](https://github.com/code-with-udit/leetcode-solutions/tree/master/0070-climbing-stairs) |
 | [0072-edit-distance](https://github.com/code-with-udit/leetcode-solutions/tree/master/0072-edit-distance) |
@@ -85,6 +86,7 @@ A collection of my LeetCode solutions, documenting my problem-solving journey an
 |  |
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/code-with-udit/leetcode-solutions/tree/master/0003-longest-substring-without-repeating-characters) |
+| [0022-generate-parentheses](https://github.com/code-with-udit/leetcode-solutions/tree/master/0022-generate-parentheses) |
 | [0072-edit-distance](https://github.com/code-with-udit/leetcode-solutions/tree/master/0072-edit-distance) |
 | [0299-bulls-and-cows](https://github.com/code-with-udit/leetcode-solutions/tree/master/0299-bulls-and-cows) |
 | [0383-ransom-note](https://github.com/code-with-udit/leetcode-solutions/tree/master/0383-ransom-note) |
@@ -101,6 +103,7 @@ A collection of my LeetCode solutions, documenting my problem-solving journey an
 ## Backtracking
 |  |
 | ------- |
+| [0022-generate-parentheses](https://github.com/code-with-udit/leetcode-solutions/tree/master/0022-generate-parentheses) |
 | [0051-n-queens](https://github.com/code-with-udit/leetcode-solutions/tree/master/0051-n-queens) |
 | [0052-n-queens-ii](https://github.com/code-with-udit/leetcode-solutions/tree/master/0052-n-queens-ii) |
 | [0078-subsets](https://github.com/code-with-udit/leetcode-solutions/tree/master/0078-subsets) |
@@ -242,4 +245,8 @@ A collection of my LeetCode solutions, documenting my problem-solving journey an
 |  |
 | ------- |
 | [0069-sqrtx](https://github.com/code-with-udit/leetcode-solutions/tree/master/0069-sqrtx) |
+## Bracket Sequences
+|  |
+| ------- |
+| [0022-generate-parentheses](https://github.com/code-with-udit/leetcode-solutions/tree/master/0022-generate-parentheses) |
 <!---LeetCode Topics End-->
