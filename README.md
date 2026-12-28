@@ -37,6 +37,7 @@ A collection of my LeetCode solutions, documenting my problem-solving journey an
 | [0704-binary-search](https://github.com/code-with-udit/leetcode-solutions/tree/master/0704-binary-search) |
 | [0983-minimum-cost-for-tickets](https://github.com/code-with-udit/leetcode-solutions/tree/master/0983-minimum-cost-for-tickets) |
 | [1046-last-stone-weight](https://github.com/code-with-udit/leetcode-solutions/tree/master/1046-last-stone-weight) |
+| [1636-sort-array-by-increasing-frequency](https://github.com/code-with-udit/leetcode-solutions/tree/master/1636-sort-array-by-increasing-frequency) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/code-with-udit/leetcode-solutions/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2161-partition-array-according-to-given-pivot](https://github.com/code-with-udit/leetcode-solutions/tree/master/2161-partition-array-according-to-given-pivot) |
 | [2256-minimum-average-difference](https://github.com/code-with-udit/leetcode-solutions/tree/master/2256-minimum-average-difference) |
@@ -155,6 +156,7 @@ A collection of my LeetCode solutions, documenting my problem-solving journey an
 | [0036-valid-sudoku](https://github.com/code-with-udit/leetcode-solutions/tree/master/0036-valid-sudoku) |
 | [0299-bulls-and-cows](https://github.com/code-with-udit/leetcode-solutions/tree/master/0299-bulls-and-cows) |
 | [0383-ransom-note](https://github.com/code-with-udit/leetcode-solutions/tree/master/0383-ransom-note) |
+| [1636-sort-array-by-increasing-frequency](https://github.com/code-with-udit/leetcode-solutions/tree/master/1636-sort-array-by-increasing-frequency) |
 | [2295-replace-elements-in-an-array](https://github.com/code-with-udit/leetcode-solutions/tree/master/2295-replace-elements-in-an-array) |
 | [2570-merge-two-2d-arrays-by-summing-values](https://github.com/code-with-udit/leetcode-solutions/tree/master/2570-merge-two-2d-arrays-by-summing-values) |
 | [3217-delete-nodes-from-linked-list-present-in-array](https://github.com/code-with-udit/leetcode-solutions/tree/master/3217-delete-nodes-from-linked-list-present-in-array) |
@@ -193,6 +195,7 @@ A collection of my LeetCode solutions, documenting my problem-solving journey an
 | ------- |
 | [0015-3sum](https://github.com/code-with-udit/leetcode-solutions/tree/master/0015-3sum) |
 | [0088-merge-sorted-array](https://github.com/code-with-udit/leetcode-solutions/tree/master/0088-merge-sorted-array) |
+| [1636-sort-array-by-increasing-frequency](https://github.com/code-with-udit/leetcode-solutions/tree/master/1636-sort-array-by-increasing-frequency) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/code-with-udit/leetcode-solutions/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/code-with-udit/leetcode-solutions/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3842-toggle-light-bulbs](https://github.com/code-with-udit/leetcode-solutions/tree/master/3842-toggle-light-bulbs) |
