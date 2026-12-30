@@ -47,6 +47,7 @@ A collection of my LeetCode solutions, documenting my problem-solving journey an
 | [2460-apply-operations-to-an-array](https://github.com/code-with-udit/leetcode-solutions/tree/master/2460-apply-operations-to-an-array) |
 | [2570-merge-two-2d-arrays-by-summing-values](https://github.com/code-with-udit/leetcode-solutions/tree/master/2570-merge-two-2d-arrays-by-summing-values) |
 | [3105-longest-strictly-increasing-or-strictly-decreasing-subarray](https://github.com/code-with-udit/leetcode-solutions/tree/master/3105-longest-strictly-increasing-or-strictly-decreasing-subarray) |
+| [3169-count-days-without-meetings](https://github.com/code-with-udit/leetcode-solutions/tree/master/3169-count-days-without-meetings) |
 | [3217-delete-nodes-from-linked-list-present-in-array](https://github.com/code-with-udit/leetcode-solutions/tree/master/3217-delete-nodes-from-linked-list-present-in-array) |
 | [3364-minimum-positive-sum-subarray](https://github.com/code-with-udit/leetcode-solutions/tree/master/3364-minimum-positive-sum-subarray) |
 | [3693-climbing-stairs-ii](https://github.com/code-with-udit/leetcode-solutions/tree/master/3693-climbing-stairs-ii) |
@@ -208,6 +209,7 @@ A collection of my LeetCode solutions, documenting my problem-solving journey an
 | [0015-3sum](https://github.com/code-with-udit/leetcode-solutions/tree/master/0015-3sum) |
 | [0088-merge-sorted-array](https://github.com/code-with-udit/leetcode-solutions/tree/master/0088-merge-sorted-array) |
 | [1636-sort-array-by-increasing-frequency](https://github.com/code-with-udit/leetcode-solutions/tree/master/1636-sort-array-by-increasing-frequency) |
+| [3169-count-days-without-meetings](https://github.com/code-with-udit/leetcode-solutions/tree/master/3169-count-days-without-meetings) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/code-with-udit/leetcode-solutions/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/code-with-udit/leetcode-solutions/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3842-toggle-light-bulbs](https://github.com/code-with-udit/leetcode-solutions/tree/master/3842-toggle-light-bulbs) |
