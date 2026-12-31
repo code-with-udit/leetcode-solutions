@@ -28,6 +28,7 @@ A collection of my LeetCode solutions, documenting my problem-solving journey an
 | [0035-search-insert-position](https://github.com/code-with-udit/leetcode-solutions/tree/master/0035-search-insert-position) |
 | [0036-valid-sudoku](https://github.com/code-with-udit/leetcode-solutions/tree/master/0036-valid-sudoku) |
 | [0051-n-queens](https://github.com/code-with-udit/leetcode-solutions/tree/master/0051-n-queens) |
+| [0056-merge-intervals](https://github.com/code-with-udit/leetcode-solutions/tree/master/0056-merge-intervals) |
 | [0063-unique-paths-ii](https://github.com/code-with-udit/leetcode-solutions/tree/master/0063-unique-paths-ii) |
 | [0078-subsets](https://github.com/code-with-udit/leetcode-solutions/tree/master/0078-subsets) |
 | [0088-merge-sorted-array](https://github.com/code-with-udit/leetcode-solutions/tree/master/0088-merge-sorted-array) |
@@ -208,6 +209,7 @@ A collection of my LeetCode solutions, documenting my problem-solving journey an
 |  |
 | ------- |
 | [0015-3sum](https://github.com/code-with-udit/leetcode-solutions/tree/master/0015-3sum) |
+| [0056-merge-intervals](https://github.com/code-with-udit/leetcode-solutions/tree/master/0056-merge-intervals) |
 | [0088-merge-sorted-array](https://github.com/code-with-udit/leetcode-solutions/tree/master/0088-merge-sorted-array) |
 | [1636-sort-array-by-increasing-frequency](https://github.com/code-with-udit/leetcode-solutions/tree/master/1636-sort-array-by-increasing-frequency) |
 | [3169-count-days-without-meetings](https://github.com/code-with-udit/leetcode-solutions/tree/master/3169-count-days-without-meetings) |
@@ -258,4 +260,8 @@ A collection of my LeetCode solutions, documenting my problem-solving journey an
 |  |
 | ------- |
 | [0022-generate-parentheses](https://github.com/code-with-udit/leetcode-solutions/tree/master/0022-generate-parentheses) |
+## Quicksort
+|  |
+| ------- |
+| [0056-merge-intervals](https://github.com/code-with-udit/leetcode-solutions/tree/master/0056-merge-intervals) |
 <!---LeetCode Topics End-->
