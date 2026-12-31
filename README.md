@@ -102,6 +102,7 @@ A collection of my LeetCode solutions, documenting my problem-solving journey an
 | [2053-kth-distinct-string-in-an-array](https://github.com/code-with-udit/leetcode-solutions/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2914-minimum-number-of-changes-to-make-binary-string-beautiful](https://github.com/code-with-udit/leetcode-solutions/tree/master/2914-minimum-number-of-changes-to-make-binary-string-beautiful) |
 | [3168-minimum-number-of-chairs-in-a-waiting-room](https://github.com/code-with-udit/leetcode-solutions/tree/master/3168-minimum-number-of-chairs-in-a-waiting-room) |
+| [3330-find-the-original-typed-string-i](https://github.com/code-with-udit/leetcode-solutions/tree/master/3330-find-the-original-typed-string-i) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/code-with-udit/leetcode-solutions/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3884-first-matching-character-from-both-ends](https://github.com/code-with-udit/leetcode-solutions/tree/master/3884-first-matching-character-from-both-ends) |
 ## Backtracking
